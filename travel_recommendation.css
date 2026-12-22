@@ -129,3 +129,139 @@ body {
     background: #075d57;
     transform: translateY(-1px);
 }
+
+.hero {
+    position: relative;
+    display: flex;
+    min-height: 650px;
+    flex-direction: column;
+    justify-content: center;
+    padding: 82px 9% 62px;
+    background:
+        linear-gradient(90deg, rgb(8 24 38 / 82%) 0%, rgb(8 24 38 / 62%) 46%, rgb(8 24 38 / 12%) 100%),
+        linear-gradient(0deg, rgb(8 24 38 / 28%), transparent 60%),
+        url("https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=2400&q=85") center 48% / cover no-repeat;
+}
+
+.hero-content {
+    max-width: 610px;
+    padding-bottom: 44px;
+}
+
+.eyebrow {
+    margin: 0 0 12px;
+    color: var(--teal);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.hero .eyebrow {
+    color: #a9e8d8;
+}
+
+h1,
+h2,
+p {
+    margin-top: 0;
+}
+
+.hero h1 {
+    margin-bottom: 13px;
+    color: #fff;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(40px, 5.5vw, 68px);
+    font-weight: 400;
+    letter-spacing: -2px;
+    line-height: 1.05;
+    text-shadow: 0 2px 18px rgb(0 0 0 / 25%);
+}
+
+.hero-copy {
+    max-width: 510px;
+    margin-bottom: 22px;
+    color: rgb(255 255 255 / 90%);
+    font-size: 16px;
+    line-height: 1.6;
+    text-shadow: 0 1px 8px rgb(0 0 0 / 35%);
+}
+
+.explore-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    color: #c4f4e8;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.explore-link:hover {
+    text-decoration: underline;
+}
+
+.recommendations {
+    width: 100%;
+    max-width: 900px;
+    min-height: 68px;
+    padding: 18px 22px;
+    border: 1px solid rgb(255 255 255 / 75%);
+    border-radius: 14px;
+    background: rgb(255 255 255 / 82%);
+    box-shadow: 0 12px 34px rgb(25 83 68 / 10%);
+}
+
+.social-links {
+    position: absolute;
+    top: 50%;
+    left: 3.2%;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    transform: translateY(-50%);
+}
+
+.social-links a {
+    display: grid;
+    width: 30px;
+    height: 30px;
+    place-items: center;
+    border: 1px solid rgb(255 255 255 / 56%);
+    border-radius: 50%;
+    color: #fff;
+    transition: background-color 160ms ease, transform 160ms ease;
+}
+
+.social-links a:hover,
+.social-links a:focus-visible {
+    background: var(--teal);
+    transform: translateX(3px);
+}
+
+.social-links svg {
+    width: 15px;
+    height: 15px;
+    fill: currentColor;
+}
+
+.recommendations h2 {
+    margin-bottom: 7px;
+    color: var(--ink);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 21px;
+    font-weight: 400;
+}
+
+.search-status {
+    margin-bottom: 0;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.results-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 12px;
+    margin-top: 15px;
+}

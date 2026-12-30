@@ -265,3 +265,125 @@ p {
     gap: 12px;
     margin-top: 15px;
 }
+
+/* ABOUT US */
+
+.about-page {
+    min-height: calc(100vh - 68px);
+    padding: 58px 9% 72px;
+    background:
+        linear-gradient(90deg, rgb(8 24 38 / 86%), rgb(8 24 38 / 58%)),
+        url("https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=2400&q=85") center / cover fixed no-repeat;
+    color: #fff;
+}
+
+.about-intro {
+    max-width: 930px;
+    margin-bottom: 42px;
+}
+
+.about-page h1,
+.about-page h2 {
+    margin-bottom: 18px;
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: 400;
+}
+
+.about-page .eyebrow {
+    color: #a9e8d8;
+}
+
+.about-page h1 {
+    font-size: clamp(42px, 6vw, 68px);
+}
+
+.about-copy {
+    max-width: 900px;
+    padding: 20px 24px;
+    border: 1px solid rgb(255 255 255 / 28%);
+    border-radius: 12px;
+    background: rgb(8 24 38 / 38%);
+    color: rgb(255 255 255 / 92%);
+    line-height: 1.7;
+}
+
+.about-copy p:last-child {
+    margin-bottom: 0;
+}
+
+.team-section {
+    display: grid;
+    grid-template-columns: minmax(190px, 0.75fr) 2fr;
+    gap: 30px;
+    align-items: center;
+    padding: 28px;
+    border: 1px solid rgb(255 255 255 / 28%);
+    border-radius: 14px;
+    background: rgb(8 24 38 / 48%);
+}
+
+.team-heading h2 {
+    margin-bottom: 10px;
+    font-size: clamp(30px, 4vw, 42px);
+}
+
+.team-heading > p:last-child {
+    margin-bottom: 0;
+    color: rgb(255 255 255 / 82%);
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.team-card {
+    min-height: 218px;
+    padding: 20px 16px;
+    border: 1px solid rgb(255 255 255 / 25%);
+    border-radius: 12px;
+    background: rgb(255 255 255 / 12%);
+    text-align: center;
+    backdrop-filter: blur(5px);
+}
+
+.team-avatar {
+    display: grid;
+    width: 52px;
+    height: 52px;
+    margin: 0 auto 13px;
+    place-items: center;
+    border: 2px solid rgb(255 255 255 / 78%);
+    border-radius: 50%;
+    background: #d7f0e9;
+    color: #15574f;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.team-card h3 {
+    margin: 0 0 6px;
+    font-size: 16px;
+}
+
+.team-card p {
+    margin-bottom: 0;
+}
+
+.team-role {
+    color: #a9e8d8;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.team-bio {
+    margin-top: 12px;
+    color: rgb(255 255 255 / 80%);
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+/* END ABOUT US */

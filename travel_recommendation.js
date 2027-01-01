@@ -134,6 +134,12 @@ function renderRecommendations(recommendations) {
     })
 }
 
+function clearResults() {
+    searchInput.value = "";
+    resultsContainer.replaceChildren();
+    searchStatus.textContent = "Search for a place, country, beach, or temple to get started.";
+}
+
 searchForm.addEventListener("submit", async (event) => {
     event.preventDefault();
 
@@ -188,3 +194,5 @@ searchForm.addEventListener("submit", async (event) => {
         }
     }
 });
+
+resetButton.addEventListener("click", clearResults);

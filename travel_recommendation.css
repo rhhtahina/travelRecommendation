@@ -266,6 +266,54 @@ p {
     margin-top: 15px;
 }
 
+.result-card {
+    overflow: hidden;
+    border-radius: 10px;
+    background: #eff8f3;
+    box-shadow: 0 3px 12px rgb(25 83 68 / 8%);
+    /* text-align: center; */
+}
+
+.result-image {
+    display: block;
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+.result-card-content {
+    padding: 14px 15px 16px;
+}
+
+.result-card h3 {
+    margin: 0 0 7px;
+    color: #174e47;
+    font-size: 15px;
+}
+
+.result-card p {
+    margin: 0;
+    color: #52716e;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.result-category {
+    margin-bottom: 7px !important;
+    color: var(--teal) !important;
+    font-size: 10px !important;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.result-time {
+    margin-top: 10px !important;
+    color: #174e47 !important;
+    font-size: 11px !important;
+    font-weight: 700;
+}
+
 .visually-hidden {
     position: absolute;
     width: 1px;

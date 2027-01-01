@@ -87,6 +87,53 @@ function createRecommendations(data) {
     return recommendations;
 }
 
+function renderRecommendations(recommendations) {
+    resultsContainer.replaceChildren();
+
+    recommendations.forEach((recommendation) => {
+        const card = document.createElement("article");
+        card.className = "result-card";
+
+        const image = document.createElement("img");
+        image.className = "result-image";
+
+        image.src = recommendation.imageUrl;
+        image.alt = `View of ${recommendation.name}`;
+        image.loading = "lazy";
+        image.decoding = "async";
+
+        const content = document.createElement("div");
+        content.className = "result-card-content";
+
+        const category = document.createElement("p");
+        category.className = "result-category";
+        category.textContent = recommendation.name;
+
+        const name = document.createElement("h3");
+        name.textContent = recommendation.name;
+
+        const description = document.createElement("p");
+        description.textContent = recommendation.description;
+
+        const localTime = document.createElement("p");
+        localTime.className = "result-time";
+
+        const time = new Date().toLocaleTimeString("en-US", {
+            timeZone: recommendation.timeZone,
+            hour12: true,
+            hour: "numeric",
+            minute: "2-digit",
+            second: "2-digit",
+        });
+
+        localTime.textContent = `Local time: ${time}`;
+
+        content.append(category, name, description, localTime);
+        card.append(image, content);
+        resultsContainer.append(card);
+    })
+}
+
 searchForm.addEventListener("submit", async (event) => {
     event.preventDefault();
 
@@ -118,6 +165,14 @@ searchForm.addEventListener("submit", async (event) => {
         console.log("Loaded travel recommendations", data);
 
         const matches = filterRecommendations(createRecommendations(data), query);
+
+        renderRecommendations(matches);
+
+        searchStatus.textContent = matches.length
+            ?
+                `Found ${matches.length} recommendation${matches.length === 1 ? "" : "s"}.`
+            :
+                `No recommendations found for "${searchInput.value.trim()}".`;
     } catch (error) {
         resultsContainer.replaceChildren();
 
